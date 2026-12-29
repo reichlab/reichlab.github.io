@@ -80,6 +80,17 @@
   image: /images/people/Isaac.jpg
   links: []
 
+- name: Emily Tyszka
+  role: PhD Student
+  description: | 
+    Emily is a PhD student in Epidemiology. She is interested in infectious disease epidemiology and
+    how analytics can best support public health action. Before coming to UMass, she worked at the
+    Massachusetts Department of Public Health as a surveillance epidemiologist. 
+  image: /images/people/Emily.jpeg
+  links:
+    - name: flaticon-linkedin-1
+      url: "https://www.linkedin.com/in/emily-tyszka/"
+
 # Staff section
 
 - name: Matthew Cornell
